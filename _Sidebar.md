@@ -14,3 +14,5 @@
 - **[Tweaking the model file](Tweaking-the-model-file)**
 - **[Packing the mod archive](Packing-the-mod-archive)**
 - **[Testing the mod in‐game](Testing-the-mod-in‐game)**
+- **[(Optional) Re-texture variants]((Optional)-Re‐texture-variants)**
+- **[Credits and links](Credits)**
