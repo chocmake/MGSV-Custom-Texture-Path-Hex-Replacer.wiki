@@ -12,7 +12,7 @@ Launch the game and call for a supply drop. If all went correctly you'll see you
 
 Nice. Now we have a swish new re-texture ready to be used and/or [published](http://www.nexusmods.com/metalgearsolidvtpp/).
 
-If you're considering releasing a few variations of your re-texture check out the [next, optional section]((Optional)-Re‐texture-variants) which covers it. Otherwise you might like to look at the [credits and links](Credits-and-links) section.
+If you're considering releasing a few variations of your re-texture check out the [next, optional section]((Optional)-Re‐texture-variants) which covers it. Otherwise you might like to look at the [credits and links](Credits) section.
 
 ***
 
