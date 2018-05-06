@@ -25,7 +25,7 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 
 - The final mod filesize becomes much smaller compared to textures packed within PFTXS files, due to only including the modified model file(s) and texture files and leaving out all the extraneous, un-modded files which bloat a mod's size and can cause mod conflicts of their own.
 - Reduced redundancy. If multiple texture files contain the same image to be re-textured it can be referenced once rather than duplicating the same file multiple times.
-- In some scenarios this method makes resolving mod conflicts easier due to the inclusion of only the affected files. See Other notes for caveats.
+- In some scenarios this method makes resolving mod conflicts easier due to the inclusion of only the affected files. See [Other notes](#other-notes) for caveats.
 - Ability to use custom names of texture files and directories within `Assets`. This allows for custom organization of modded texture files.
     - Such custom naming is actually necessary for this method since if the texture paths remained unchanged the game would continue to load the original textures.
 - After the initial model tweaks it's easier to make future modifications to the texture files since they don't need to be re-packed into a container format like PFTXS each time.
