@@ -26,8 +26,6 @@ Upon pressing Enter on the third step the hex editor program will quickly flash 
 
 Assuming the steps were followed and the paths were valid it should state the FMDL file was successfully modified. After that we're finished with the FMDL model file, since it was only needed to change the texture path it looks for.
 
-Almost ready to test in-game! If you encountered any problems see the Troubleshooting sub-section below, otherwise the only thing left is packaging it all up in a file usable in the popular SnakeBite mod manager. [Onto the next section!](Packing-the-mod-archive).
-
 ***
 
 ### Troubleshooting
@@ -38,3 +36,11 @@ If the batch script states the modification was unsuccessful check a few things:
 - Make sure the directory structure is correct, that the original FTEX was from the `Original` directory and the custom FTEX from the `Modded` directory.
 - Check that the textures dropped in the script window were `.ftex`.
 - Unicode characters in paths are unsupported. If the directory futher up you happen to have placed the files within contains any Unicode characters the hex editor won't open the file properly. A number of command-line MGSV tools also lack Unicode path support.
+
+***
+
+### Next
+
+**[Packing the mod archive](Packing-the-mod-archive)**
+
+Almost ready to test in-game! If you encountered any problems see the Troubleshooting sub-section above, otherwise the only thing left is packaging it all up in a file usable in the popular SnakeBite mod manager. [Onto the next section!](Packing-the-mod-archive).
