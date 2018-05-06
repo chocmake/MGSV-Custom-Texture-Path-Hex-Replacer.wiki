@@ -87,4 +87,4 @@ Ready for the next section!
 
 ### Next
 
-[Tweaking the model file]() to point to our fancy new custom path.
+**[Tweaking the model file](Tweaking-the-model-file)** to point to our fancy new custom path.
