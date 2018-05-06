@@ -58,4 +58,4 @@ Congrats, it's all ready to test in-game 🎉.
 
 ### Next
 
-**[Testing in-game]()** The fun part.
+**[Testing in-game](Testing-the-mod-in‐game)** The fun part.
