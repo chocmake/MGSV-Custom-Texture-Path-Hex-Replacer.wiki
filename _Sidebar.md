@@ -1,6 +1,6 @@
 **General**
 
-- **[Intro](home)**
+- **[Overview](home)**
 - **[Comparison to PFTXS packing](Comparison-to-PFTXS-packing)**
 - **[Script installation](Script-installation)**
 - **[Using the script](Using-the-script)**
