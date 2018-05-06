@@ -2,11 +2,24 @@ This section covers the comparative advantages of the custom texture path method
 
 The tl;dr version is this technique allows for mods to be smaller in filesize, can reduce texture redundancy, avoids the maximum texture size limit of PFTXS, makes subsequent re-textures slightly simpler, and as the name suggests offers a way to create custom texture paths so you can name and locate the textures whatever you like within `Assets`.
 
+***
+
+**Contents**
+
+- [Filesize savings](#filesize-savings)
+- [Advantages](#advantages)
+- [Disadvantages](#disadvantages)
+- [Other notes](#other-notes)
+
+***
+
 ### Filesize savings
 
 As an example of the filesize reduction possible using this method take this existing [re-texture mod](https://www.nexusmods.com/metalgearsolidvtpp/mods/631/) of the Battle Dress. The MakeBite file was originally fairly large at 39.2MB. With the custom texture path method it was possible to remove the need for duplicate textures and instead reference just three different textures across multiple model files and reduce the size to 23MB, a saving of 41%.
 
 Additionally after re-exporting the texture in Photoshop using the settings recommended in the [mod creation guide]() from this wiki the final MakeBite size could be futher reduced to a mere 6.64MB. A significant filesize reduction of 83% from the original.
+
+***
 
 ### Advantages
 
@@ -19,11 +32,15 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
     - Editing the model file is a one-time per texture process that doesn't need to be repeated for any re-texture variants.
 - Avoids PFTXS texture filesize limitations. Going over this limit can cause texture glitches in-game, and even crash the game.
 
+***
+
 ### Disadvantages
 
 - Requires locating an additional file: the model. In contrast the PFTXS method only requires the texture file(s) to be located.
     - *However* if [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) (the Unity-based, community-made Fox Engine model editor) is used to edit the FMDL file instead it will automatically detect the texture paths in plaintext and additionally allows for entering custom paths, meaning only the model file would have to located.
 - More steps involved initially, though less steps involved for subsequent texture modifications/variants compared to the PFTXS method.
+
+***
 
 ### Other notes
 
