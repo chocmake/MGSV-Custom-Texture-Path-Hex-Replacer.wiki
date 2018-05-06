@@ -37,7 +37,7 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 ### Disadvantages
 
 - Requires locating an additional file: the model. In contrast the PFTXS method only requires the texture file(s) to be located.
-    - *However* if [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) (the Unity-based, community-made Fox Engine model editor) is used to edit the FMDL file instead it will automatically detect the texture paths in plaintext and additionally allows for entering custom paths, meaning only the model file would have to located.
+    - *However* if [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) (the Unity-based, community-made Fox Engine model editor) is used to inspect the FMDL file instead it will automatically detect the texture paths in plaintext and additionally allows for entering custom paths, meaning only the model file would have to located.
 - More steps involved initially, though less steps involved for subsequent texture modifications/variants compared to the PFTXS method.
 
 ***
