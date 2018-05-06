@@ -31,7 +31,7 @@ For an expanded comparative list of advantages of this method to the more common
     - [Installing SnakeBite mod manager](Packing-the-mod-archive#installing-snakebite-mod-manager)
     - [Mod installation](Packing-the-mod-archive#mod-installation)
 - [Testing the mod in‐game](Testing-the-mod-in‐game)
-- [(Optional) Creating re-texture variants]()
+- [(Optional) Creating re-texture variants]((Optional)-Re‐texture-variants)
 - [Credits and links](Credits)
 ***
 
