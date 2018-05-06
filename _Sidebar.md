@@ -12,3 +12,4 @@
 **Re-texture guide**
 
 - **[Intro](Re‐texturing-a-Supply-Box)**
+- **[Working with directories(Working-with-directories)**
