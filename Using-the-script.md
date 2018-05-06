@@ -1,10 +1,14 @@
 It's pretty straightforward overall but for the sake of documentation each section below goes into extra detail.
 
+***
+
 Contents:
 
 - [Launching](#launching)
 - [Script usage](#script-usage)
 - [Required path structure](#required-path-structure)
+
+***
 
 ## Launching
 
@@ -28,7 +32,9 @@ Personally I like having mod tools in the Send To menu (seen when right-clicking
 
 Now the script can be launched from any location by right-clicking a model file and sending it to the batch script from the 'Send to' context menu drop-down.
 
-## Script usage
+***
+
+### Script usage
 
 The script prompts for three things:
 
@@ -41,6 +47,8 @@ Drag and drop the files onto the script window as prompted, pressing Enter after
 > Tip: dragging and dropping the original/modded FTEX texture file onto the window isn't strictly necessary. You can alternatively copy the Windows path to the FTEX files as text instead, pasting it into the batch script by right-clicking its window and selecting *Paste*.
 
 ![script in practice](https://user-images.githubusercontent.com/34178938/39673073-f88aea88-5178-11e8-836d-08b1bda91ac2.gif)
+
+***
 
 ## Required path structure
 
@@ -60,6 +68,8 @@ For the first example path notice how it doesn't matter where the directories ou
 It also doesn't matter if the inner `Assets` directory where the FTEX is located is nested within other `Assets` higher than it (which frequently occurs when unpacking files within other files), since the script will remove all but the last `Assets` directory for the value it converts.
 
 For the second example path it's a hashed filename and located outside of `Assets`.
+
+***
 
 ### Custom FTEX Path
 
