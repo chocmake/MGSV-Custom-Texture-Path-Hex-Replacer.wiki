@@ -15,7 +15,7 @@ To keep things organized and make it easier to keep track of what we're doing cr
 
 > Note: it's important to place these directories not too deep in the drive (ie: within too many existing sub-directories), since when modding there can be a lot of nested directories when unpacking files, and Windows File Explorer only supports a maximum path depth of 260 characters. If you create your main modding directory too deep in the drive at worst you may experience some files silently fail to unpack/re-pack correctly.
 
-After that, within the directory named `Original`, manually re-create the structure that the files we identified in the [last section](Re‐texturing-a-Supply-Box) were contained within originally, starting from `Assets` all the way down, with empty sub-directories. Then copy the files we identified into the matching locations within our newly created structure.
+After that, within the directory named `Original`, manually re-create the structure that the files we identified in the [last section](Re‐texturing-a-Supply-Box#identifying-the-model-and-texture-files) were contained within originally, starting from `Assets` all the way down, with empty sub-directories. Then copy the files we identified into the matching locations within our newly created structure.
 
 ![original - structure re-created - model path](https://user-images.githubusercontent.com/34178938/39673553-0967d844-5182-11e8-8261-bd85abba01ee.png)
 
