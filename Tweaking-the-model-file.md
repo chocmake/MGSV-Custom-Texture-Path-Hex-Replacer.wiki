@@ -2,13 +2,6 @@
 
 ***
 
-**Contents**
-
-- [Using the batch script](#using-the-batch-script)
-- [Troubleshooting](#troubleshooting)
-
-***
-
 Time for one of the simplest parts of the modding process. Now we have all the re-texturing complete we can tweak the model file using the automated [batch script](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/wiki/Script-installation) this Github repository was created for. This is to tell the model file to look for our new custom texture path instead of the original texture path it had been looking for previously.
 
 ***
