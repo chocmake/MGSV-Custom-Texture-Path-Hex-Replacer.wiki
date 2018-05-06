@@ -5,7 +5,7 @@ Let's get it configured!
     - [GzsTool (BobDoleOwndU version)](https://github.com/BobDoleOwndU/GzsTool/releases)
     - [XVI32 hex editor](http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm)
 
-2. Download and unzip the *MGSV Custom Texture Path Hex Replacer* script from the latest zip in the [Releases](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/releases/) section of this Github repo.
+2. Download and unzip the *MGSV Custom Texture Path Hex Replacer* script from the top download in the [Releases](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/releases/latest) section of this Github repo.
 
 3. Open the `MGSV-Custom-Texture-Path-Hex-Replacer.bat` script.
 
