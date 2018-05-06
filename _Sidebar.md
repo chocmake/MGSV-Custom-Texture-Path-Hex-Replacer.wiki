@@ -10,3 +10,5 @@
 ***
 
 **Re-texture guide**
+
+- **[Intro](Re‐texturing-a-Supply-Box)**
