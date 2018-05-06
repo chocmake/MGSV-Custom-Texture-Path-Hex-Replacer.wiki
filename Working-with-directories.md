@@ -4,10 +4,12 @@
 
 **Contents**
 
-- [Creating the structure](Working-with-directories)
-- [Choosing a custom texture path](choosing-a-custom-texture-path)
+- [The initial structure](#the-initial-structure)
+- [Choosing a custom texture path](#choosing-a-custom-texture-path)
 
 ***
+
+### The initial structure
 
 To keep things organized and make it easier to keep track of what we're doing create a new directory elsewhere on your drive, some place where you expect to work on the modded files, and within it create two sub-directories: `Original` and `Modded`.
 
