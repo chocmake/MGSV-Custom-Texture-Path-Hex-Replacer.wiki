@@ -14,4 +14,4 @@ If you're considering releasing a few variations of your re-texture check out th
 
 **[(Optional) Re-texture variants](Re-texture-variants)**
 
-**[Credits and links](Credits-and-links)
+**[Credits and links](Credits-and-links)**
