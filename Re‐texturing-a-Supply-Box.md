@@ -112,7 +112,7 @@ In the next section we'll create some new directories that we can then copy the 
 
 ***
 
-> Tip: something to keep in mind about FTEX texture files contained within PFTXS files is frequently they're just references to the FTEX and not the entire texture, so searching for the filename separately within the texture DAT files is usually necessary in those cases to either find the full set of files or complete an incomplete set found in the PFTXS. You'll know when its the full texture set when all three associated `.ftexs` files are present (ie: `.1.ftex`, `.2.ftex` and `.3.ftex`).
+> Tip: something to keep in mind about FTEX texture files contained within PFTXS files is frequently they're just references to the FTEX and not the entire texture, so searching for the filename separately within the texture DAT files is usually necessary in those cases to either find the full set of files or complete an incomplete set found in the PFTXS. You'll know when its the full texture set when all three associated `.ftexs` files are present (ie: `.1.ftexs`, `.2.ftexs` and `.3.ftexs`).
 
 > Tip: sometimes locating the files you need for a particular re-texture can be tricky. It's common to find FPK files that share the same filename as the PFTXS that contains the desired FTEX textures (eg: `plparts_battledress.fpk` + `plparts_battledress.pftxs`) but it's not always as straightforward, and like modding in general there can be some trial and error involved.
 
