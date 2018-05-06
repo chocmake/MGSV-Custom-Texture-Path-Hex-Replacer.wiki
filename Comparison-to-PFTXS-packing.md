@@ -15,12 +15,14 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 - In some scenarios this method makes resolving mod conflicts easier due to the inclusion of only the affected files. See Other notes for caveats.
 - Ability to use custom names of texture files and directories within `Assets`. This allows for custom organization of modded texture files.
     - Such custom naming is actually necessary for this method since if the texture paths remained unchanged the game would continue to load the original textures.
-- After the initial model tweaks it's easier to make future modifications to the texture files since they don't need to be re-packed into a container format like PFTXS each time. Additionally, editing the model file is a one-time process that doesn't need to be repeated for any re-texture variants.
+- After the initial model tweaks it's easier to make future modifications to the texture files since they don't need to be re-packed into a container format like PFTXS each time.
+    - Additionally, editing the model file is a one-time per texture process that doesn't need to be repeated for any re-texture variants.
 - Avoids PFTXS texture filesize limitations. Going over this limit can cause texture glitches in-game, and even crash the game.
 
 ### Disadvantages
 
-- Requires locating an additional file: the model. In contrast the PFTXS method only requires the texture file(s) to be located. *However* if [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) (the Unity-based, community-made Fox Engine model editor) is used to edit the FMDL file instead it will automatically detect the texture paths in plaintext and additionally allows for entering custom paths, meaning only the model file would have to located.
+- Requires locating an additional file: the model. In contrast the PFTXS method only requires the texture file(s) to be located.
+    - *However* if [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) (the Unity-based, community-made Fox Engine model editor) is used to edit the FMDL file instead it will automatically detect the texture paths in plaintext and additionally allows for entering custom paths, meaning only the model file would have to located.
 - More steps involved initially, though less steps involved for subsequent texture modifications/variants compared to the PFTXS method.
 
 ### Other notes
