@@ -16,7 +16,7 @@ For an expanded comparative list of advantages of this method to the more common
 
 - [Tools used](#tools-used)
 - [Unpacking the data files](#unpacking-the-data-files)
-    - [Identifying the model and texture files](#identifying-the model-and-texture-files)
+    - [Identifying the model and texture files](#identifying-the-model-and-texture-files)
 - [Working with directories](Working-with-Directories)
     - [Choosing a custom texture path](Working-with-Directories#choosing-a-custom-texture-path)
 - [Creating the texture file](Creating-the-texture-file)
