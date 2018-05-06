@@ -9,7 +9,7 @@
 
 **Re-texture guide**
 
-- **[Intro + unpacking the files](Re‐texturing-a-Supply-Box)**
+- **[Intro, unpacking the files](Re‐texturing-a-Supply-Box)**
 - **[Working with directories](Working-with-directories)**
 - **[Creating the texture file](Creating-the-texture-file)**
 - **[Tweaking the model file](Tweaking-the-model-file)**
