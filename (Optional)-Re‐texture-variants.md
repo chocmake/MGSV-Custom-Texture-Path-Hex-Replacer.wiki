@@ -6,7 +6,7 @@ Since we've completed the basis of the mod it's now easy to create alternate re-
 
 All you need to change for creating an alternate re-texture is the modded FTEX/FTEXS in your custom path within `Modded`. First saving the alternate texture from Photoshop to a DDS then converting it again to FTEX using FtexTool as outlined in the [earlier steps](Creating-the-texture-file#converting-back-to-ftex).
 
-After that just generate a new Makebite file and you're set!
+After that just generate a new MakeBite file and you're set!
 
 > Note: the header graphic of simple alternate color re-textures is just for illustrative purposes, realistically it could be anything you want as the texture. Dick Butt supply drop anyone?
 
