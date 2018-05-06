@@ -32,7 +32,7 @@ For an expanded comparative list of advantages of this method to the more common
     - [Mod installation](Packing-the-mod-archive#mod-installation)
 - [Testing the mod in‐game](Testing-the-mod-in‐game)
 - [(Optional) Creating re-texture variants]()
-- [Credits](Credits)
+- [Credits and links](Credits)
 ***
 
 ## Tools used
