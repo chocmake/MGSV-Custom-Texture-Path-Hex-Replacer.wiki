@@ -9,13 +9,13 @@
 
 ***
 
-Time for one of the simplest parts of the modding process. Now we have all the re-texturing complete we can tweak the model file using the automated batch script this Github repository was created for. This is to tell the model file to look for our new custom texture path instead of the original texture path it had been looking for previously.
+Time for one of the simplest parts of the modding process. Now we have all the re-texturing complete we can tweak the model file using the automated [batch script](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/wiki/Script-installation) this Github repository was created for. This is to tell the model file to look for our new custom texture path instead of the original texture path it had been looking for previously.
 
 ***
 
 ### Using the batch script
 
-1. Open the [batch script](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/releases/latest) and drag and drop the `.fmdl` file from within the `Modded` directory onto the window, then press Enter.
+1. Open the batch script and drag and drop the `.fmdl` file from within the `Modded` directory onto the window, then press Enter.
     - The script can actually be launched a few different ways, see [this wiki page](Using-the-script#launching) for alternative methods.
 2. Drag and drop the `.ftex` from within the `Original` directory onto the window, then press Enter. 
 3. Drag and drop the `.ftex` from your custom path within the `Modded` directory onto the window, then press Enter.
