@@ -15,6 +15,8 @@ The meat and potatoes of any re-texture mod is obviously the actual re-texturing
 
 Something to keep in mind is the lighting of the game and reflectivity of the model's material affect how colors appear in-game. This particularly affects light colors/shades in albedo textures when viewed in-game where they can look blown-out/overexposed if made *too* light. If you experience this you may need to reduce the lightest parts of a texture's brightness to get a desired look.
 
+> Tip: for more technical details about texture files in MGSV refer to [this external wiki page](http://metalgearmodding.wikia.com/wiki/Textures).
+
 ***
 
 ### Converting and importing the texture
