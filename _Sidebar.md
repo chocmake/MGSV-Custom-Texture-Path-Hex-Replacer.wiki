@@ -12,3 +12,4 @@
 - **[Working with directories](Working-with-directories)**
 - **[Creating the texture file](Creating-the-texture-file)**
 - **[Tweaking the model file](Tweaking-the-model-file)**
+- **[Packing the mod archive](Packing-the-mod-archive)**
