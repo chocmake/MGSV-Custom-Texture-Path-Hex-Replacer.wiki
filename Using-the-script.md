@@ -5,6 +5,7 @@ It's pretty straightforward overall but for the sake of documentation each secti
 Contents:
 
 - [Launching](#launching)
+    [(Optional) Adding a shortcut to the Send To menu](#optional-adding-a-shortcut-to-the-send-to-menu)
 - [Script usage](#script-usage)
 - [Required path structure](#required-path-structure)
 
