@@ -94,6 +94,8 @@ For a helpful list of game file abbreviations for characters, items, weapons, et
 
 Often FTEX files will be packed within PFTXS files which require unpacking as well (using a tool like GzsTool), but in this case the textures happen to be standalone, saving an extra step for the purposes of this guide.
 
+***
+
 ### **Next**
 
 **[Working with directories](Working-with-Directories)**
