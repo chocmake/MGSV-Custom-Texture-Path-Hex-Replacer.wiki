@@ -4,7 +4,7 @@ This guide covers creating a re-texture mod for the supply drop box in *Metal Ge
 
 The technique used in this guide is particularly of value to those already familiar with the PFTXS method of texture packing, as it has several advantages, including: smaller mod filesize, reduced redundancy, avoids the PFTXS texture filesize limit (which can lead to glitches and at worst game crashes), and makes subsequent re-texturing easier. If you happen to be familiar with some aspects already feel free to skim through them, checking out the relevant points.
 
-For an expanded comparative list of advantages of this method to the more commonly used PFTXS packing see [this page]() of this wiki, which includes a real example of an existing re-texture mod that was reduced in size by 41% using this method alone, and a further 42% using the texture export settings suggested in this guide.
+For an expanded comparative list of advantages of this method to the more commonly used PFTXS packing see [this page](Comparison-to-PFTXS-packing) of this wiki, which includes a real example of an existing re-texture mod that was reduced in size by 41% using this method alone, and a further 42% using the texture export settings suggested in this guide.
 
 > Note: for a more advanced implementation of this approach one can alternatively use [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki), a Unity-based Fox Engine model editor made by members of the MGSV modding community. The primary benefit in comparison to the steps in this guide is the model editor's ability to automatically detect the original texture path(s) from a model file, saving the need to locate the texture path(s) separately (which is about the only drawback to doing this otherwise).
 
@@ -14,22 +14,22 @@ For an expanded comparative list of advantages of this method to the more common
 
 **Contents**
 
-- [Tools used]()
-- [Unpacking the data files]()
-    - [Identifying the model and texture files]()
-- [Working with directories]()
-    - [Choosing a custom texture path]()
-- [Creating the texture file]()
-- [Using the batch script]()
-- [Generating a SnakeBite mod file]()
-- [Testing in-game]()
+- [Tools used](#tools-used)
+- [Unpacking the data files](#unpacking-the-data-files)
+    - [Identifying the model and texture files](#identifying-the model-and-texture-files)
+- [Working with directories](Working-with-Directories)
+    - [Choosing a custom texture path](Working-with-Directories#choosing-a-custom-texture-path)
+- [Creating the texture file](Creating-the-texture-file)
+- [Tweaking the model file](Tweaking-the-model-file)
+- [Packing the mod archive](Packing-the-mod-archive)
+- [Testing in-game](Testing-in-game)
 - [(Optional) Creating re-texture variants]()
-- [Credits]()
+- [Credits](Credits)
 ***
 
 ## Tools used
 
-First follow the [installation]() page on the wiki grab the batch script and set up the two required tools it uses, then continue by downloading the following:
+First follow the [installation](Script-installation) page on the wiki grab the batch script and set up the two required tools it uses, then continue by downloading the following:
 
 - [FtexTool](https://github.com/Atvaark/FtexTool/releases).
     - Converts between FTEX texture files used by the game and DDS texture files openable in an image editor.
