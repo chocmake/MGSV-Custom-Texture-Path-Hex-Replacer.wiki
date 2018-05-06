@@ -15,7 +15,7 @@ Time for one of the simplest parts of the modding process. Now we have all the r
 
 ### Using the batch script
 
-1. Open the [batch script](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/releases) and drag and drop the `.fmdl` file from within the `Modded` directory onto the window, then press Enter.
+1. Open the [batch script](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/releases/latest) and drag and drop the `.fmdl` file from within the `Modded` directory onto the window, then press Enter.
     - The script can actually be launched a few different ways, see [this wiki page](Using-the-script#launching) for alternative methods.
 2. Drag and drop the `.ftex` from within the `Original` directory onto the window, then press Enter. 
 3. Drag and drop the `.ftex` from your custom path within the `Modded` directory onto the window, then press Enter.
