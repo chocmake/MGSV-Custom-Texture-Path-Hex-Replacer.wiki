@@ -45,7 +45,7 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 ### Other notes
 
 - Certain textures in MGSV are standalone and are not contained originally within PFTXS files. For these it's possible to use the same original texture path for simpler mod creation.
-    - For the purposes of the [re-texture guide]() in this wiki I decided to use a supply box texture as the basis, which despite happening to be a standalone texture I felt was more visually interesting for the guide. However it is textures which are normally contained within PFTXS files where this custom texture path method benefits the most.
+    - For the purposes of the [re-texture guide](Re‐texturing-a-Supply-Box) in this wiki I decided to use a supply box texture as the basis, which despite happening to be a standalone texture I felt was more visually interesting for the guide. However it is textures which are normally contained within PFTXS files where this custom texture path method benefits the most.
 - While some mod conflicts can be avoided using this method (see Advantages) if two mods for different re-textured objects use the custom texture path method and have tweaked the same model file the user would need to know the non-custom, original texture path in order to re-tweak the model file again to resolve the conflict.
 
     If the mod author notes what the original texture path is, or if their custom path uses a simple suffix to the original texture path like `_mod` this is a non-issue.
