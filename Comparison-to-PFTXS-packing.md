@@ -17,7 +17,7 @@ The tl;dr version is this technique allows for mods to be smaller in filesize, c
 
 As an example of the filesize reduction possible using this method take this existing [re-texture mod](https://www.nexusmods.com/metalgearsolidvtpp/mods/631/) of the Battle Dress. The MakeBite file was originally fairly large at 39.2MB. With the custom texture path method it was possible to remove the need for duplicate textures and instead reference just three different textures across multiple model files and reduce the size to 23MB, a saving of 41%.
 
-Additionally after re-exporting the texture in Photoshop using the settings recommended in the [mod creation guide]() from this wiki the final MakeBite size could be futher reduced to a mere 6.64MB. A significant filesize reduction of 83% from the original.
+Additionally after re-exporting the texture in Photoshop using the settings recommended in the [mod creation guide](Creating-the-texture-file#exporting-the-texture) from this wiki the final MakeBite size could be futher reduced to a mere 6.64MB. A significant filesize reduction of 83% from the original.
 
 ***
 
