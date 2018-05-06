@@ -98,9 +98,9 @@ Often FTEX files will be packed within PFTXS files which require unpacking as we
 
 ### **Next**
 
-**[Working with directories](Working-with-Directories)**
+**[Working with directories](Working-with-directories)**
 
-In the next section we'll create some new directories that we can then copy the above files above to. [Onward!]()
+In the next section we'll create some new directories that we can then copy the above files above to. [Onward!](Working-with-directories)
 
 ***
 
