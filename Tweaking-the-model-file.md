@@ -25,4 +25,4 @@ Assuming the steps were followed and the paths were valid it should state the FM
 
 **[Packing the mod archive](Packing-the-mod-archive)**
 
-Almost ready to test in-game! If you encountered any problems see the [Troubleshooting](Troubleshooting) section of the wiki, otherwise the only thing left is packaging it all up in a file usable in the popular SnakeBite mod manager. [Onto the next section!](Packing-the-mod-archive).
+Almost ready to test in-game! If you encountered any problems see the [Troubleshooting](Troubleshooting) section of the wiki, otherwise the only thing left before testing it in the game is packaging it all up in a file usable in the popular SnakeBite mod manager. [Onto the next section!](Packing-the-mod-archive).
