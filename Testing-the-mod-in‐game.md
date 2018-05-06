@@ -4,6 +4,8 @@
 
 Finally we can check out our mod in the game itself! Launch the game and call for a supply drop. If all went correctly you'll see your brand new re-texture come flying through the sky.
 
+![screenshot](https://user-images.githubusercontent.com/34178938/39674733-a7c1fc48-5193-11e8-9a90-dd62bf6b12c1.jpg)
+
 Nice. Now we have a swish new re-texture ready to be used and/or [published](http://www.nexusmods.com/metalgearsolidvtpp/).
 
 If you're considering releasing a few variations of your re-texture check out the [next, optional section](Re-texture-variants) which covers it. Otherwise you might like to look at the [credits and links](Credits-and-links) section.
