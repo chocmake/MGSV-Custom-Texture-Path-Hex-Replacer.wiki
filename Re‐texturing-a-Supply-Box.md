@@ -26,8 +26,6 @@ For an expanded comparative list of advantages of this method to the more common
     - [Exporting the texture](Creating-the-texture-file#exporting-the-texture)
     - [Converting back to FTEX](Creating-the-texture-file#converting-back-to-ftex)
 - [Tweaking the model file](Tweaking-the-model-file)
-    - [Using the batch script](Tweaking-the-model-file#using-the-batch-script)
-    - [Troubleshooting](Tweaking-the-model-file#troubleshooting)
 - [Packing the mod archive](Packing-the-mod-archive)
     - [Generating the mod file using MakeBite](Packing-the-mod-archive#generating-the-mod-file-using-makebite)
     - [Installing SnakeBite mod manager](Packing-the-mod-archive#installing-snakebite-mod-manager)
