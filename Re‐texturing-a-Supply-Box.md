@@ -60,7 +60,7 @@ Similar to the required programs of the batch script, unzip FtexTool to a more p
 
 The first thing we'll need to do to actually see the files we want to mod is extract them from within the huge data files used by the game.
 
-Find your install directory of the game. For me it happens to be `G:\Steam\steamapps\common\MGS_TPP\master`.
+Find your install directory of the game. For me it happens to be `G:\Steam\steamapps\common\MGS_TPP\`. Within it open the `master` directory.
 
 ![prior to unpacking](https://user-images.githubusercontent.com/34178938/39673319-58cd4b8a-517d-11e8-8910-b04798aeff9e.png)
 
