@@ -55,7 +55,7 @@ For this guide I'll be using the following custom directory structure. It's here
 
     Assets\Mods\choc\SupplyBoxVariants\
 
-![custom path used in guide location](https://user-images.githubusercontent.com/34178938/39673690-14eb1512-5184-11e8-86ca-fc3eaaf46d57.png)
+![custom path used in guide location](https://user-images.githubusercontent.com/34178938/39675321-c89c5018-519c-11e8-9511-f1bf233d6cf0.png)
 
 Only a couple rules are necessary for a custom texture path:
 
