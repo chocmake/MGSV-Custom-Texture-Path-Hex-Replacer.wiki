@@ -16,7 +16,7 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 - Ability to use custom names of texture files and directories within `Assets`. This allows for custom organization of modded texture files.
     - Such custom naming is actually necessary for this method since if the texture paths remained unchanged the game would continue to load the original textures.
 - After the initial model tweaks it's easier to make future modifications to the texture files since they don't need to be re-packed into a container format like PFTXS each time.
-    - Additionally, editing the model file is a one-time per texture process that doesn't need to be repeated for any re-texture variants.
+    - Editing the model file is a one-time per texture process that doesn't need to be repeated for any re-texture variants.
 - Avoids PFTXS texture filesize limitations. Going over this limit can cause texture glitches in-game, and even crash the game.
 
 ### Disadvantages
