@@ -94,7 +94,13 @@ For a helpful list of game file abbreviations for characters, items, weapons, et
 
 Often FTEX files will be packed within PFTXS files which require unpacking as well (using a tool like GzsTool), but in this case the textures happen to be standalone, saving an extra step for the purposes of this guide.
 
+### **Next**
+
+**[Working with directories](Working-with-Directories)**
+
 In the next section we'll create some new directories that we can then copy the above files above to. [Onward!]()
+
+***
 
 > Tip: something to keep in mind about FTEX texture files contained within PFTXS files is frequently they're just references to the FTEX and not the entire texture, so searching for the filename separately within the texture DAT files is usually necessary in those cases to either find the full set of files or complete an incomplete set found in the PFTXS. You'll know when its the full texture set when all three associated `.ftexs` files are present (ie: `.1.ftex`, `.2.ftex` and `.3.ftex`).
 
