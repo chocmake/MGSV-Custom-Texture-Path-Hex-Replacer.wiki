@@ -63,6 +63,8 @@ Only a couple rules are necessary for a custom texture path:
 > Tip: basing the modded custom path on the original texture path with something simple like `_mod` appended to the FTEX filename has the somewhat useful (if infrequently used) passive benefit of allowing others to more easily resolve mod conflicts if two texture mods for different objects happen to have edited the same model file, since users can infer what the original path was and re-tweak the model file as needed. Alternatively you could just post what the original texture path was for users in your mod description.
 > Note: if you decide to use something like the simple suffix naming as mentioned above, and the original texture isn't contained within `Assets` but located within the root directory (the directory one up), you would still need to place the modded version somewhere within `Assets`, even if it's just directly within it.
 
+***
+
 ### **Next**
 
 **[Creating the texture file](Creating-the-texture-file)**
