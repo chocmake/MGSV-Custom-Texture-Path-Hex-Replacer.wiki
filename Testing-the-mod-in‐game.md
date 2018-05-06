@@ -2,7 +2,9 @@
 
 ***
 
-Finally we can check out our mod in the game itself! If you're just reading through casually and want to download and test a pre-made version you can so with [this MakeBite file](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/files/1977742/SupplyBoxVariants-White.zip) of the white supply box used throughout the guide. Just unzip and install with SnakeBite.
+Finally we can check out our mod in the game itself!
+
+> Tip: if you're just reading through casually and want to download and test a pre-made version you can so with [this MakeBite file](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer/files/1977742/SupplyBoxVariants-White.zip) of the white supply box used throughout the guide. Just unzip and install with SnakeBite.
 
 Launch the game and call for a supply drop. If all went correctly you'll see your brand new re-texture come flying through the sky.
 
