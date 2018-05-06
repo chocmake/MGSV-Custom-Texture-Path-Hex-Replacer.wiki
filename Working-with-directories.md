@@ -1,5 +1,14 @@
 ![working-with-directories](https://user-images.githubusercontent.com/34178938/39673511-3d36e1f2-5181-11e8-8ec6-1c182b58a63f.png)
 
+***
+
+**Contents**
+
+- [Creating the structure](Working-with-directories)
+- [Choosing a custom texture path](choosing-a-custom-texture-path)
+
+***
+
 To keep things organized and make it easier to keep track of what we're doing create a new directory elsewhere on your drive, some place where you expect to work on the modded files, and within it create two sub-directories: `Original` and `Modded`.
 
 ![original and modded directories created](https://user-images.githubusercontent.com/34178938/39673548-eeda8922-5181-11e8-93ff-d9dac31dc78f.png)
