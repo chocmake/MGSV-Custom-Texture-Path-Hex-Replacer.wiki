@@ -11,4 +11,4 @@
 
 **Re-texture guide**
 
-- **[Intro](Re‐texturing-a-Supply-Box)**
+- **[Intro and file unpacking](Re‐texturing-a-Supply-Box)**
