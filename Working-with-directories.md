@@ -41,8 +41,6 @@ We can now copy the model and its directory structure into the `Modded` director
 
 Great! On to the next step.
 
-> Tip: for more details about texture files in MGSV refer to [this external wiki page](http://metalgearmodding.wikia.com/wiki/Textures).
-
 ***
 
 ### Choosing a custom texture path
