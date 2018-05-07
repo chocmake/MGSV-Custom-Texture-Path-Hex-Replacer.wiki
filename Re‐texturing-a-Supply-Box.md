@@ -37,7 +37,7 @@ For an expanded comparative list of advantages of this method to the more common
 
 ## Tools used
 
-First follow the [installation](Script-installation) page on the wiki grab the batch script and set up the two required tools it uses, then continue by downloading the following:
+First follow the [installation](Script-installation) page on the wiki, grab the batch script and set up the two required tools it uses, then continue by downloading the following:
 
 - [FtexTool](https://github.com/Atvaark/FtexTool/releases).
     - Converts between FTEX texture files used by the game and DDS texture files openable in an image editor.
