@@ -39,9 +39,9 @@ For an expanded comparative list of advantages of this method to the more common
 
 First follow the [installation](Script-installation) page on the wiki, grab the batch script and set up the two required tools it uses, then continue by downloading the following:
 
-- [FtexTool](https://github.com/Atvaark/FtexTool/releases).
+- [FtexTool](https://github.com/Atvaark/FtexTool/releases)
     - Converts between FTEX texture files used by the game and DDS texture files openable in an image editor.
-- [Nvidia's texture tools for Photoshop](https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop).
+- [Nvidia's texture tools for Photoshop](https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop)
     - A DDS texture file export plugin.
     - A DDS plugin for GIMP is also available but from one MGSV modder's experience it lacks the necessary compression settings for this purpose.
 - [SnakeBite Mod Manager](https://www.nexusmods.com/metalgearsolidvtpp/mods/106/?tab=files)
