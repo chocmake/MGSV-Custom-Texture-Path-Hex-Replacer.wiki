@@ -25,7 +25,8 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 
 - The final mod filesize becomes much smaller compared to textures packed within PFTXS files, due to only including the modified model file(s) and texture files and leaving out all the extraneous, un-modded files which bloat a mod's size and can cause mod conflicts of their own.
 - Reduced redundancy. If multiple texture files contain the same image to be re-textured it can be referenced once rather than duplicating the same file multiple times.
-- In some scenarios this method makes resolving mod conflicts easier due to the inclusion of only the affected files. See [Other notes](#other-notes) for caveats.
+- Makes resolving mod conflicts marginally easier due to the inclusion of only the affected files.
+    - With PFTXS it can sometimes be unclear which texture files have been modded in order to resolve conflicts when another mod uses the same PFTXS. Using this method on the other hand the FMDL can be re-modified by determining the hash of the conflicting mod's texture path by dropping the file on the batch script (since only the affected texture(s) are included the mod's path is self-evident).
 - Ability to use custom names of texture files and directories within `Assets`. This allows for custom organization of modded texture files.
     - Such custom naming is actually necessary for this method since if the texture paths remained unchanged the game would continue to load the original textures.
 - After the initial model tweaks it's easier to make future modifications to the texture files since they don't need to be re-packed into a container format like PFTXS each time.
@@ -46,8 +47,3 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 
 - Certain textures in MGSV are standalone and are not contained originally within PFTXS files. For these it's possible to use the same original texture path for simpler mod creation.
     - For the purposes of the [re-texture guide](Re‐texturing-a-Supply-Box) in this wiki I decided to use a supply box texture as the basis, which despite happening to be a standalone texture I felt was more visually interesting for the guide. However it is textures which are normally contained within PFTXS files where this custom texture path method benefits the most.
-- While some mod conflicts can be avoided using this method (see Advantages) if two mods for different re-textured objects use the custom texture path method and have tweaked the same model file the user would need to know the non-custom, original texture path in order to re-tweak the model file again to resolve the conflict.
-
-    If the mod author notes what the original texture path is, or if their custom path uses a simple suffix to the original texture path like `_mod` this is a non-issue. Alternatively if the FMDL Studio model editor is used to inspect the FMDL it will also display the texture paths.
-
-    In the case of mod conflicts using the PFTXS method the user still needs to know the location of the modded texture file(s) within the PFTXS to resolve the conflict, however given all the extraneous, un-modded files included in PFTXS it's not particularly straightforward for users to infer which files were modded unless the mod author discloses them.
