@@ -28,6 +28,8 @@ Something to keep in mind is the lighting of the game and reflectivity of the mo
 ![dds import - read properties](https://user-images.githubusercontent.com/34178938/46054705-d3a1a080-c18b-11e8-9ee9-6673f907c6f9.png)
     - Note: some versions of Photoshop, such as Creative Cloud (CC), don't automatically display the DDS Read Properties window when opening texture files. To access the window in those versions instead first go to save any file as a DDS (see step 1 in the [following section](#exporting-the-texture)) then when the [Nvidia export options window](https://user-images.githubusercontent.com/34178938/46054990-2af44080-c18d-11e8-955c-91db492a74fd.png) appears click the *Read Config* button, which will open the same options window as seen above.
 
+> Tip: if you notice when importing a texture that multiple sizes of the texture appear in the one image this means that the MIP maps are being loaded, which we don't want. See step 3 above for how to disable them being loaded at import.
+
 ***
 
 ### Making the texture
