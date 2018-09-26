@@ -22,7 +22,7 @@ Something to keep in mind is the lighting of the game and reflectivity of the mo
 ### Converting and importing the texture
 
 1. Download and install [Nvidia's texture tools for Photoshop](https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop).
-2. Convert the FTEX texture file we identified in the [earlier section](Re‐texturing-a-Supply-Box#identifying-the-model-and-texture-files), contained within the `Original` directory, to a usuable DDS file for Photoshop by dragging and dropping just the `.ftex` file onto FtexTool.exe. A `.dds` texture file will appear beside the `.ftex`.
+2. Convert the FTEX texture file we identified in the [earlier section](Re‐texturing-a-Supply-Box#identifying-the-model-and-texture-files), contained within the `Original` directory, to a usable DDS file for Photoshop by dragging and dropping just the `.ftex` file onto FtexTool.exe. A `.dds` texture file will appear beside the `.ftex`.
 ![Conversion to DDS](https://user-images.githubusercontent.com/34178938/39673841-db5559fe-5186-11e8-80e6-71106d9bb420.gif)
 3. Open the DDS file in Photoshop and in the Nvidia DDS Read Properties import window make sure the *Load MIP Maps* option is unchecked.
 ![dds import - read properties](https://user-images.githubusercontent.com/34178938/46054705-d3a1a080-c18b-11e8-9ee9-6673f907c6f9.png)
