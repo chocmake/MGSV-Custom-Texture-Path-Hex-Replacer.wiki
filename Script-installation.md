@@ -2,7 +2,7 @@ Let's get it configured!
 
 1. Download and unzip the required programs below used by the script to a more permanent desired location (eg: `C:\Modding\Tools\` or wherever you like). Just make sure they're located in a path without any Unicode characters.
 
-    - [GzsTool (BobDoleOwndU version)](https://github.com/BobDoleOwndU/GzsTool/releases)
+    - [GzsTool (BobDoleOwndU version)](https://github.com/BobDoleOwndU/GzsTool/releases/latest)
     - [XVI32 hex editor](http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm)
 
 > Note: for those who might have older versions of BobDoleOwndU's GzsTool make sure to grab the latest version linked above otherwise key functions won't work.
