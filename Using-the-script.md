@@ -16,8 +16,8 @@ Contents:
 The script can opened a few different ways:
 
 - Opening the script by double-clicking it.
-- Dropping an FMDL/FV2 file on its icon.
-- Launching it from an FMDL/FV2 file via a custom Send To context menu shortcut.
+- Dropping an FMDL file on its icon.
+- Launching it from an FMDL file via a custom Send To context menu shortcut.
 
 You might only use the script rarely so it may be easiest to just double-click the script when needed.
 
@@ -39,7 +39,7 @@ Now the script can be launched from any location by right-clicking a model file 
 
 The script prompts for three things:
 
-- The model file (`.fmdl`, or for particular uses a `.fv2` file)
+- The model file (`.fmdl`)
 - The original texture path (`.ftex`)
 - The modded texture path (`.ftex`)
 
