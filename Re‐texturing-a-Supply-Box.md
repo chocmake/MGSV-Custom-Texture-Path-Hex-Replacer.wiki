@@ -110,6 +110,8 @@ In the next section we'll create some new directories that we can then copy the 
 
 ***
 
+### **Footnotes**
+
 > Tip: occasionally files you're looking for will be located within the DAT files of the `0` and `1` subdirectories within `master`. These directories contain the game patches, including the DLC. Ideally you'd want all the DAT files within `master` unpacked so you can easily search through them but in this case we already knew the location of the necessary files.
 
 > Tip: something to keep in mind about FTEX texture files contained within PFTXS files is frequently they're just references to the FTEX and not the entire texture, so searching for the filename separately within the texture DAT files is usually necessary in those cases to either find the full set of files or complete an incomplete set found in the PFTXS. You'll know when its the full texture set when all the associated `.ftexs` files are present (ie: `.1.ftexs`, `.2.ftexs` and `.3.ftexs`, though for very small textures it may be only the first two)
@@ -118,4 +120,6 @@ In the next section we'll create some new directories that we can then copy the 
 
 > Tip: if you're having trouble finding the files for a particular model you want to re-texture you may need to refer to existing mods [from the Nexus](http://www.nexusmods.com/metalgearsolidvtpp/) or ask around places like the [Discord chat](https://discord.gg/CJTgvzu).
 
-> Note: while more advanced and comprehensive than the simple re-texturing covered in this guide the Unity-based [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) Fox Engine model editor can automatically detect the original texture path from any FMDL model file. Potentially in the future a standalone tool to detect texture paths from FMDL files might become available, should someone from the community decide to create it.
+> Note: this guide focuses on modding an FMDL model file, as that's what the supply box uses to reference the texture path. However you may discover in some cases the model you're wanting to re-texture has the texture path instead referenced in a FV2 file. There isn't to my knowledge a handy list of which textures are like this so in such cases it's up to trial and error, though afaik fewer textures are referenced in FV2 than FMDL files. Both file types are supported by the process outlined in this guide.
+
+> Note: while more advanced and comprehensive than the simple re-texturing covered in this guide the Unity-based [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) Fox Engine model editor can automatically detect the original texture path from any model file. Potentially in the future a standalone tool to detect texture paths might become available, should someone from the community decide to create it.
