@@ -39,11 +39,13 @@ Now the script can be launched from any location by right-clicking a model file 
 
 The script prompts for three things:
 
-- The model file (`.fmdl`, or for particular uses a `.fv2` file)
+- The model file (`.fmdl`), or Form Variation file (`.fv2`)
 - The original texture path (`.ftex`)
 - The modded texture path (`.ftex`)
 
 Drag and drop the files onto the script window as prompted, pressing Enter after each prompt. At the end the script will then silently launch the hex editor and replace the original texture path with the custom texture path.
+
+> Tip: occasionally texture paths used by the game will be stored in Form Variation (FV2) files instead of FMDL files. The script supports replacing textures for both.
 
 > Tip: dragging and dropping the original/modded FTEX texture file onto the window isn't strictly necessary. You can alternatively copy the Windows path to the FTEX files as text instead, pasting it into the batch script by right-clicking its window and selecting *Paste*.
 
