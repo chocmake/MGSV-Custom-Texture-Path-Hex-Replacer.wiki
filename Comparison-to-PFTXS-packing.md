@@ -28,7 +28,7 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 - The final mod filesize becomes much smaller compared to textures packed within PFTXS files, due to only including the modified model file(s) and texture files and leaving out all the extraneous, un-modded files which bloat a mod's size and can cause mod conflicts of their own.
 - Reduced redundancy. If multiple texture files contain the same image to be re-textured it can be referenced once rather than duplicating the same file multiple times.
 - Makes resolving mod conflicts marginally easier due to the inclusion of only the affected files.
-    - With PFTXS it can sometimes be unclear which texture files have been modded in order to resolve conflicts when another mod uses the same PFTXS. Using this method on the other hand the FMDL can be re-modified by determining the hash of the conflicting mod's texture path by dropping the file on the batch script (since only the affected texture(s) are included the mod's texture path is self-evident).
+    - With PFTXS it can sometimes be unclear which texture files have been modded in order to resolve conflicts when another mod uses the same PFTXS. Using this method on the other hand the model file can be re-modified by determining the hash of the conflicting mod's texture path by dropping the file on the batch script (since only the affected texture(s) are included the mod's texture path is self-evident).
 - Ability to use custom names of texture files and directories within `Assets`. This allows for custom organization of modded texture files.
     - Such custom naming is actually necessary for this method since if the texture paths remained unchanged the game would continue to load the original textures.
 - After the initial model tweaks it's easier to make future modifications to the texture files since they don't need to be re-packed into a container format like PFTXS each time.
@@ -40,7 +40,7 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 ### Disadvantages
 
 - Requires locating an additional file: the model. In contrast the PFTXS method only requires the texture file(s) to be located.
-    - *However* if [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) (the Unity-based, community-made Fox Engine model editor) is used to inspect the FMDL file instead it will automatically detect the texture paths in plaintext and additionally allows for entering custom paths, meaning only the model file would have to located.
+    - *However* if [FMDL Studio](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) (the Unity-based, community-made Fox Engine model editor) is used to inspect the model file instead it will automatically detect the texture paths in plaintext and additionally allows for entering custom paths, meaning only the model file would have to located.
 - More steps involved initially, though less steps involved for subsequent texture modifications/variants compared to the PFTXS method.
 
 ***
