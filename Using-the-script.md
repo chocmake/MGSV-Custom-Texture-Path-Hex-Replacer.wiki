@@ -31,7 +31,7 @@ Personally I like having mod tools in the Send To menu (seen when right-clicking
 
 ![send to example](https://user-images.githubusercontent.com/34178938/39673084-3794f37c-5179-11e8-9159-2385cb498719.png)
 
-Now the script can be launched from any location by right-clicking a model file and sending it to the batch script from the 'Send to' context menu drop-down.
+Now the script can be launched from any location by right-clicking a target file and sending it to the batch script from the 'Send to' context menu drop-down.
 
 ***
 
@@ -39,7 +39,7 @@ Now the script can be launched from any location by right-clicking a model file 
 
 The script prompts for three things:
 
-- The model file (`.fmdl`), or Form Variation file (`.fv2`)
+- The target file (`.fmdl` or `.fv2`)
 - The original texture path (`.ftex`)
 - The modded texture path (`.ftex`)
 
@@ -55,11 +55,11 @@ Drag and drop the files onto the script window as prompted, pressing Enter after
 
 ## Required path structure
 
-The model file needs to be an actual FMDL file located on the drive so it can be modified by the hex editor, however the texture paths can either be simply pasted into the prompt in text form if you already know what they are/will be, or drag and dropped as actual files into the script window when prompted.
+The target file needs to be an actual FMDL file located on the drive so it can be modified by the hex editor, however the texture paths can either be simply pasted into the prompt in text form if you already know what they are/will be, or drag and dropped as actual files into the script window when prompted.
 
 ### Original FTEX path
 
-It's important to keep the original FTEX texture path in its original directory structure since the script uses the path beginning from the last `Assets` directory to create the appropriate value for modifying the model file.
+It's important to keep the original FTEX texture path in its original directory structure since the script uses the path beginning from the last `Assets` directory to create the appropriate value for modifying the target file.
 
 Below are two different example of original FTEX texture paths that would be correct to use, seen as Windows full paths. Such full Windows paths are then converted by the script into a usable format automatically.
 
