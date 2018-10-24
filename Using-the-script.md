@@ -49,7 +49,7 @@ Drag and drop the files onto the script window as prompted, pressing Enter after
 
 > Tip: dragging and dropping the original/modded FTEX texture file onto the window isn't strictly necessary. You can alternatively copy the Windows path to the FTEX files as text instead, pasting it into the batch script by right-clicking its window and selecting *Paste*.
 
-![script in practice](https://user-images.githubusercontent.com/34178938/39673073-f88aea88-5178-11e8-836d-08b1bda91ac2.gif)
+![script in practice](https://user-images.githubusercontent.com/34178938/47422782-30b26580-d7cf-11e8-8347-f0e920e235b5.gif)
 
 ***
 
