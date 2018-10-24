@@ -23,6 +23,8 @@ Additionally after re-exporting the texture in Photoshop using the settings reco
 
 ### Advantages
 
+> Note: for the purposes of simplification in the following lists 'model file' is referring to either FMDL or FV2 (Form Variation) files.
+
 - The final mod filesize becomes much smaller compared to textures packed within PFTXS files, due to only including the modified model file(s) and texture files and leaving out all the extraneous, un-modded files which bloat a mod's size and can cause mod conflicts of their own.
 - Reduced redundancy. If multiple texture files contain the same image to be re-textured it can be referenced once rather than duplicating the same file multiple times.
 - Makes resolving mod conflicts marginally easier due to the inclusion of only the affected files.
