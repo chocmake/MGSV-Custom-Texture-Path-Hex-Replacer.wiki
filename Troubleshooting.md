@@ -6,7 +6,7 @@ If the batch script states the modification was unsuccessful check a few things:
 - Unicode characters in paths are unsupported. If the directory further up you happen to have placed the files within contains any Unicode characters the hex editor won't open the file properly. A number of command-line MGSV tools also lack Unicode path support.
 
 **File related**
-- Make sure the filename for the custom FTEX path doesn't contain spaces. Remove spaces or use underscores instead. If spaces are used the hex output for the custom path will still generate and the script report that it has modified the model but glitches will appear in-game.
+- Make sure none of the directory/file names for the custom FTEX path contain spaces. Remove spaces or use underscores instead. If spaces are used a hex output will still generate and the script report that it has modified the model but glitches will appear in-game.
 - The texture path might not actually be contained with the model file. This could be because the 'Original FTEX Path' entered was incorrect, or it's an unmatching model file, or even because the model file has already been modified by you earlier.
 - Make sure the texture directory structure is correct, that the original FTEX path entered was from an un-modded directory with the same structure as the unpacked path, and the custom FTEX file is located within your desired location within an `Assets` directory (the script will make you aware of the latter).
 
