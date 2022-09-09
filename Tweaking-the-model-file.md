@@ -13,7 +13,7 @@ Time for one of the simplest parts of the modding process. Now we have all the r
 2. Drag and drop the `.ftex` from within the `Original` directory onto the window, then press Enter. 
 3. Drag and drop the `.ftex` from your custom path within the `Modded` directory onto the window, then press Enter.
 
-![script in practice](https://user-images.githubusercontent.com/34178938/47422782-30b26580-d7cf-11e8-8347-f0e920e235b5.gif)
+![script in practice-v0 3](https://user-images.githubusercontent.com/34178938/189296967-cf86d966-e023-4be5-a46a-de089166b292.gif)
 
 Upon pressing Enter on the third step the hex editor program will quickly flash open to find and replace the hex strings as listed in the batch script window, from the original texture path to the new, custom one we made.
 
